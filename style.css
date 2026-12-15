@@ -1,0 +1,112 @@
+/* Overall page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F7FB;
+    color: #263445;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: #142D4E;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navigation */
+nav {
+    background-color: #245B91;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Profile photo */
+img {
+    width: 180px;
+    height: 180px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+/* Footer */
+footer {
+    background-color: #142D4E;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+img {
+    max-width: 100%;
+}
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    section {
+        margin: 12px;
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}
+/* Contact form */
+form {
+    max-width: 500px;
+    margin-top: 20px;
+}
+
+label {
+    font-weight: bold;
+    color: #142D4E;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border: 1px solid #B8C9DC;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+button {
+    background-color: #245B91;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #142D4E;
+}
